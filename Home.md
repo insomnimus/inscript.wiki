@@ -1,0 +1,1 @@
+Documentation pages for the inscript syntax.
