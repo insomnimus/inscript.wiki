@@ -256,6 +256,8 @@ interval:= 25m # 25 minutes
 }
 ```
 
+Command line arguments past to inscript are passed down to the script, available as `$0, $1... $n` where $0 is the scripts name.
+
 A caveat:
 
 Variables are treated as temporary env variables for the script and every command within, so it's possible to shadow actual environment variables and the variables set will be passed to the child processes as an environment variable.
